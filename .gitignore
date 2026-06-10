@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.env
+.env
+.streamlit/secrets.toml
+.venv/
+venv/
+*.egg-info/
+dist/
+build/
+.DS_Store
